@@ -1,0 +1,8 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#0B0F0E"/>
+  <g filter="url(#a)"><circle cx="820" cy="120" r="170" fill="#39FF14" opacity=".2"/></g>
+  <text x="60" y="140" font-size="64" fill="#39FF14">FRESH DROPS</text>
+  <text x="60" y="200" font-size="28" fill="#E7FFE8">New keys added daily</text>
+  <defs><filter id="a"><feGaussianBlur stdDeviation="50"/></filter></defs>
+</svg>

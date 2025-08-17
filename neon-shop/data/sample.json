@@ -1,0 +1,238 @@
+{
+  "categories": [
+    {
+      "id": "c1",
+      "name": "Game Keys"
+    },
+    {
+      "id": "c2",
+      "name": "Gift Cards"
+    },
+    {
+      "id": "c3",
+      "name": "Software Licenses"
+    },
+    {
+      "id": "c4",
+      "name": "Subscriptions"
+    }
+  ],
+  "banners": [
+    {
+      "id": "b1",
+      "title": "Neon Deals",
+      "subtitle": "Up to 50% off today",
+      "image": "/banner-1.svg",
+      "href": "/products"
+    },
+    {
+      "id": "b2",
+      "title": "Fresh Drops",
+      "subtitle": "New keys added daily",
+      "image": "/banner-2.svg",
+      "href": "/products?new=true"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Sample Product 1",
+      "price": 6.24,
+      "categoryId": "c1",
+      "image": "/products/p1.webp",
+      "hot": true,
+      "stock": 11,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p2",
+      "name": "Sample Product 2",
+      "price": 7.49,
+      "categoryId": "c2",
+      "image": "/products/p2.webp",
+      "hot": true,
+      "stock": 12,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p3",
+      "name": "Sample Product 3",
+      "price": 8.74,
+      "categoryId": "c3",
+      "image": "/products/p3.webp",
+      "hot": true,
+      "stock": 13,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p4",
+      "name": "Sample Product 4",
+      "price": 9.99,
+      "categoryId": "c4",
+      "image": "/products/p4.webp",
+      "hot": true,
+      "stock": 14,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p5",
+      "name": "Sample Product 5",
+      "price": 11.24,
+      "categoryId": "c1",
+      "image": "/products/p5.webp",
+      "hot": true,
+      "stock": 15,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p6",
+      "name": "Sample Product 6",
+      "price": 12.49,
+      "categoryId": "c2",
+      "image": "/products/p6.webp",
+      "hot": false,
+      "stock": 16,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p7",
+      "name": "Sample Product 7",
+      "price": 13.74,
+      "categoryId": "c3",
+      "image": "/products/p1.webp",
+      "hot": false,
+      "stock": 17,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p8",
+      "name": "Sample Product 8",
+      "price": 14.99,
+      "categoryId": "c4",
+      "image": "/products/p2.webp",
+      "hot": false,
+      "stock": 18,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p9",
+      "name": "Sample Product 9",
+      "price": 16.24,
+      "categoryId": "c1",
+      "image": "/products/p3.webp",
+      "hot": false,
+      "stock": 19,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p10",
+      "name": "Sample Product 10",
+      "price": 17.49,
+      "categoryId": "c2",
+      "image": "/products/p4.webp",
+      "hot": false,
+      "stock": 20,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p11",
+      "name": "Sample Product 11",
+      "price": 18.74,
+      "categoryId": "c3",
+      "image": "/products/p5.webp",
+      "hot": false,
+      "stock": 21,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p12",
+      "name": "Sample Product 12",
+      "price": 19.99,
+      "categoryId": "c4",
+      "image": "/products/p6.webp",
+      "hot": false,
+      "stock": 22,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p13",
+      "name": "Sample Product 13",
+      "price": 21.24,
+      "categoryId": "c1",
+      "image": "/products/p1.webp",
+      "hot": false,
+      "stock": 23,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p14",
+      "name": "Sample Product 14",
+      "price": 22.49,
+      "categoryId": "c2",
+      "image": "/products/p2.webp",
+      "hot": false,
+      "stock": 24,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p15",
+      "name": "Sample Product 15",
+      "price": 23.74,
+      "categoryId": "c3",
+      "image": "/products/p3.webp",
+      "hot": false,
+      "stock": 25,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p16",
+      "name": "Sample Product 16",
+      "price": 24.99,
+      "categoryId": "c4",
+      "image": "/products/p4.webp",
+      "hot": false,
+      "stock": 26,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p17",
+      "name": "Sample Product 17",
+      "price": 26.24,
+      "categoryId": "c1",
+      "image": "/products/p5.webp",
+      "hot": false,
+      "stock": 27,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p18",
+      "name": "Sample Product 18",
+      "price": 27.49,
+      "categoryId": "c2",
+      "image": "/products/p6.webp",
+      "hot": false,
+      "stock": 28,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p19",
+      "name": "Sample Product 19",
+      "price": 28.74,
+      "categoryId": "c3",
+      "image": "/products/p1.webp",
+      "hot": false,
+      "stock": 29,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    },
+    {
+      "id": "p20",
+      "name": "Sample Product 20",
+      "price": 29.99,
+      "categoryId": "c4",
+      "image": "/products/p2.webp",
+      "hot": false,
+      "stock": 30,
+      "description": "Crisp digital delivery. Instant code after checkout."
+    }
+  ]
+}
